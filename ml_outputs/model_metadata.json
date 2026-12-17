@@ -1,0 +1,92 @@
+{
+  "features": [
+    "C (wt%, dry)",
+    "H (wt%, dry)",
+    "N (wt%, dry)",
+    "S (wt%, dry)",
+    "O (wt%, dry, by difference)",
+    "Ash (wt%, dry)",
+    "Moisture (wt%, as received)",
+    "Volatile matter (wt%, dry)",
+    "Fixed carbon (wt%, dry)",
+    "Temperature (\u00b0C)",
+    "Steam-to-biomass ratio S/B (kg/kg)",
+    "Fluidized bed (1=yes)"
+  ],
+  "target": "H2 (mol%)",
+  "model": "Extra Trees",
+  "best_params": {
+    "max_depth": null,
+    "max_features": 1.0,
+    "min_samples_leaf": 1,
+    "n_estimators": 148
+  },
+  "input_ranges_min_max_median": {
+    "C (wt%, dry)": [
+      34.63466666666666,
+      53.77,
+      48.887916
+    ],
+    "H (wt%, dry)": [
+      4.668888888888889,
+      6.697152,
+      6.217377049180328
+    ],
+    "N (wt%, dry)": [
+      0.03977924944812362,
+      8.954904,
+      0.33882863340564
+    ],
+    "S (wt%, dry)": [
+      0.0,
+      0.5006445816956766,
+      0.113737723859041
+    ],
+    "O (wt%, dry, by difference)": [
+      33.23028411005053,
+      51.45511811023623,
+      42.51495599999999
+    ],
+    "Ash (wt%, dry)": [
+      0.2,
+      15.29284164859002,
+      2.362204724409449
+    ],
+    "Moisture (wt%, as received)": [
+      0.0,
+      11.89,
+      9.34
+    ],
+    "Volatile matter (wt%, dry)": [
+      66.81127982646422,
+      86.6,
+      79.9
+    ],
+    "Fixed carbon (wt%, dry)": [
+      10.4,
+      23.82,
+      16.03517533383997
+    ],
+    "Temperature (\u00b0C)": [
+      500.0,
+      920.0,
+      800.0
+    ],
+    "Steam-to-biomass ratio S/B (kg/kg)": [
+      0.11,
+      3.08,
+      1.07
+    ],
+    "Fluidized bed (1=yes)": [
+      0.0,
+      1.0,
+      0.5
+    ]
+  },
+  "nested_cv_unseen_feedstocks": {
+    "R2": 0.03921327930872609,
+    "RMSE": 10.405154357604046,
+    "MAE": 8.518253661459585
+  },
+  "sklearn_version": "1.9.1"
+}
